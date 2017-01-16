@@ -43,6 +43,10 @@
 │   │   │   │   │   ├── *CNPJ                           #numero do CNPJ do destinatario da nota
 │   │   │   │   │   │   ├── X-env-downloadnfe.xml       # X=AAAAMMDDHHMMSS, envio
 │   │   │   │   │   │   ├── X-downloadnfe.xml           # resposta, (-rej.xml caso haja rejeição)
+│   │   │   │   ├── DANFE                               #DANFES geradas
+│   │   │   │   │   ├── X.pdf                           # X=chave, danfe em pdf
+│   │   │   │   ├── DANFCE                              #DANFCES geradas
+│   │   │   │   │   ├── X.pdf                           # X=chave, danfce em pdf
 │   │   │   │   ├── Eventos                             #Eventos (Cancelamento, carta correção, manifestação destinatário)
 │   │   │   │   │   ├── *Nome do evento                 #Cancelamento, Correcao ou Manifestacao (*can, cce, confrec)
 │   │   │   │   │   │   ├── X-env-*.xml                 # X=numero do lote, envio de lote de eventos.
